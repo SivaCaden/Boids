@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://unomjhw557yv"]
+
+[ext_resource type="Texture2D" uid="uid://choj8cj683bh1" path="res://boid.png" id="1_xur1n"]
+
+[node name="Boid" type="Node2D" unique_id=968901499]
+scale = Vector2(0.03, 0.03)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1174124145]
+texture = ExtResource("1_xur1n")
