@@ -8,7 +8,8 @@ func _ready() -> void:
 	var img = preload("res://boid.png")
 	var texture = Sprite2D.new()
 	texture.texture = img
-	scale = Vector2(0.05, 0.05)
+	texture.rotation = PI / 2 # fix sprite rotation issue
+	scale = Vector2(0.5,0.5)
 	add_child(texture)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
